@@ -82,7 +82,7 @@ export default function Shell() {
             <div>
               <h1>{copy[0]}</h1>
               <p className="heroSub">{copy[1]}</p>
-              <div className="chiprow"><a className="ch" href="#work">{copy[2]}</a><a className="ch" href="https://github.com/vinnymadasu" target="_blank" rel="noopener noreferrer">{copy[9]}</a><a className="ch" href="https://www.linkedin.com/in/vineeth-rao-bb46651a5/" target="_blank" rel="noopener noreferrer">{copy[10]}</a></div>
+              <div className="chiprow"><a className="ch" href="#work">{copy[2]}</a><a className="ch" href="https://github.com/vinnymadasu" target="_blank" rel="noopener noreferrer">{copy[9]}</a><a className="ch" href="https://www.linkedin.com/in/vineeth-rao-madasu-bb46651a5/" target="_blank" rel="noopener noreferrer">{copy[10]}</a></div>
             </div>
             <div className="portrait">
               {/* eslint-disable-next-line @next/next/no-img-element */}
